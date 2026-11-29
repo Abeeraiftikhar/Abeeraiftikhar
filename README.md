@@ -140,108 +140,49 @@
 
 <br />
 
-<!-- ================================================= -->
+
 <!-- FEATURED PROJECTS -->
-<!-- ================================================= -->
 
-<details open>
-  <summary><b>Featured Projects</b></summary>
-  <br />
+## Featured Projects
 
-  <table width="100%">
-    <tr>
-      <td width="50%" align="center" valign="top">
+### MultiFASTA GC Analyzer
 
-        <h3>MultiFASTA GC Analyzer</h3>
+A Streamlit-based bioinformatics application for analyzing FASTA sequences, calculating GC content, and extracting useful sequence statistics.
 
-        <p>
-          A Streamlit-based bioinformatics application for analyzing
-          FASTA sequences, calculating GC content, and extracting
-          useful sequence statistics.
-        </p>
+**Technologies:** Python | Biopython | Streamlit
 
-        <p>
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-          <img src="https://img.shields.io/badge/Biopython-2E8B57?style=flat" />
-          <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit" />
-        </p>
+[View Repository](https://github.com/Abeeraiftikhar/MultiFASTA-GC-Analyzer)
 
-        <a href="https://github.com/Abeeraiftikhar/MultiFASTA-GC-Analyzer">
-          <b>View Repository</b>
-        </a>
+---
 
-      </td>
+### Salmonella Inhibitor Study
 
-      <td width="50%" align="center" valign="top">
+Computational investigation of Epigallocatechin Gallate (EGCG) and Berberine as potential inhibitors of AcrB and GyrB associated with Salmonella antibiotic resistance.
 
-        <h3>Salmonella Inhibitor Study</h3>
+**Technologies:** BLAST | MEGA | PyMOL | AutoDock Vina | Discovery Studio
 
-        <p>
-          Computational investigation of Epigallocatechin Gallate
-          and Berberine as potential inhibitors of AcrB and GyrB
-          associated with Salmonella antibiotic resistance.
-        </p>
+[Explore GitHub Projects](https://github.com/Abeeraiftikhar)
 
-        <p>
-          <img src="https://img.shields.io/badge/BLAST-Bioinformatics-blue?style=flat" />
-          <img src="https://img.shields.io/badge/PyMOL-3D%20Visualization-purple?style=flat" />
-          <img src="https://img.shields.io/badge/AutoDock%20Vina-Molecular%20Docking-green?style=flat" />
-        </p>
+---
 
-        <a href="https://github.com/Abeeraiftikhar">
-          <b>Explore Repository</b>
-        </a>
+### GSE147334 CRC Analysis
 
-      </td>
-    </tr>
+Transcriptomic analysis of colorectal cancer gene expression data using publicly available GEO datasets.
 
-    <tr>
-      <td width="50%" align="center" valign="top">
+**Technologies:** Python | GEO | Transcriptomics
 
-        <h3>GSE147334 CRC Analysis</h3>
+[View Repository](https://github.com/Abeeraiftikhar/GSE147334_TEX10_CRC_Analysis)
 
-        <p>
-          Transcriptomic analysis of colorectal cancer gene
-          expression data using publicly available GEO datasets.
-        </p>
+---
 
-        <p>
-          <img src="https://img.shields.io/badge/GEO-Data%20Analysis-blue?style=flat" />
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python" />
-          <img src="https://img.shields.io/badge/Transcriptomics-Research-green?style=flat" />
-        </p>
+### AI Drug Discovery — BRCA1
 
-        <a href="https://github.com/Abeeraiftikhar/GSE147334_TEX10_CRC_Analysis">
-          <b>View Repository</b>
-        </a>
+A computational drug discovery project exploring QSAR-based approaches and molecular analysis related to BRCA1 research.
 
-      </td>
+**Technologies:** Python | QSAR | Computational Drug Discovery
 
-      <td width="50%" align="center" valign="top">
+[View Repository](https://github.com/Abeeraiftikhar/AI-DrugDiscovery-QSAR-BRCA1)
 
-        <h3>AI Drug Discovery — BRCA1</h3>
-
-        <p>
-          A computational drug discovery project exploring
-          QSAR-based approaches and molecular analysis related
-          to BRCA1 research.
-        </p>
-
-        <p>
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python" />
-          <img src="https://img.shields.io/badge/QSAR-Research-purple?style=flat" />
-          <img src="https://img.shields.io/badge/Drug%20Discovery-Research-green?style=flat" />
-        </p>
-
-        <a href="https://github.com/Abeeraiftikhar/AI-DrugDiscovery-QSAR-BRCA1">
-          <b>View Repository</b>
-        </a>
-
-      </td>
-    </tr>
-  </table>
-
-</details>
 
 <br />
 
