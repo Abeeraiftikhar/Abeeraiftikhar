@@ -42,26 +42,40 @@
 <!-- ABOUT ME -->
 <!-- ================================================= -->
 
+
 <details open>
-  <summary><b>About Me</b></summary>
+  <summary><b>Know About Me</b></summary>
   <br />
 
-  I'm **Abeera Iftikhar**, a Biotechnology graduate and Riphah Silver Medalist with a focus on Bioinformatics, Computational Biology, Artificial Intelligence, and Technology.
+  <table>
+    <tr>
+      <td width="28%" align="center">
+        <img src="https://github.com/Abeeraiftikhar.png" width="150" alt="Abeera Iftikhar" />
+        <br />
+        <b>Abeera Iftikhar</b>
+        <br />
+        Biotechnology Graduate
+      </td>
+      <td width="72%">
 
-  My work combines biological sciences with computational approaches to explore research problems, analyze scientific data, and develop technology-driven solutions.
+        ### Hello, I'm Abeera!
 
-  **Areas of Interest**
+        A **Riphah Silver Medalist Biotechnology Graduate** exploring the intersection of biological sciences, computational research, and technology.
 
-  - Bioinformatics and Computational Biology
-  - Genomics, Transcriptomics and Molecular Research
-  - AI Applications in Biological Research
-  - Python Programming and Scientific Computing
-  - Data Analytics and Visualization
-  - Computational Drug Discovery
+        **What I Do**
+        - Bioinformatics and Computational Biology
+        - Genomics, Transcriptomics and Molecular Research
+        - AI Applications in Biological Research
+        - Scientific Computing and Data Analytics
+        - Computational Drug Discovery
 
-  I am also the **Founder of BioCode Innovators**, an initiative focused on bridging the gap between biology and technology through research, education, and innovation.
+        **Founder of [BioCode Innovators](https://biocode-innovators.github.io/Biocode-Innovators-/)** — bridging the gap between biology and technology through research, education, and innovation.
 
-  I enjoy exploring interdisciplinary ideas, building practical projects, and continuously expanding my technical skills.
+        **Currently Exploring:** Generative AI, Agentic AI, Python and technology-driven solutions.
+
+      </td>
+    </tr>
+  </table>
 
 </details>
 
