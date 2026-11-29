@@ -142,6 +142,7 @@
 
 
 
+
 <!-- FEATURED PROJECTS -->
 
 ## Featured Projects
@@ -156,17 +157,7 @@ A Streamlit-based bioinformatics application for analyzing FASTA sequences, calc
 
 ---
 
-### 2. Salmonella Inhibitor Study
-
-Computational investigation of Epigallocatechin Gallate (EGCG) and Berberine as potential inhibitors of AcrB and GyrB associated with Salmonella antibiotic resistance.
-
-**Technologies:** BLAST | MEGA | PyMOL | AutoDock Vina | Discovery Studio
-
-[Explore GitHub Projects](https://github.com/Abeeraiftikhar)
-
----
-
-### 3. GSE147334 CRC Analysis
+### 2. GSE147334 CRC Analysis
 
 Transcriptomic analysis of colorectal cancer gene expression data using publicly available GEO datasets.
 
@@ -176,7 +167,7 @@ Transcriptomic analysis of colorectal cancer gene expression data using publicly
 
 ---
 
-### 4. AI Drug Discovery — BRCA1
+### 3. AI Drug Discovery — BRCA1
 
 A computational drug discovery project exploring QSAR-based approaches and molecular analysis related to BRCA1 research.
 
@@ -186,7 +177,7 @@ A computational drug discovery project exploring QSAR-based approaches and molec
 
 ---
 
-### 5. COX-2 Molecular Docking Analysis
+### 4. COX-2 Molecular Docking Analysis
 
 Molecular docking analysis exploring ligand interactions with Cyclooxygenase-2 (COX-2), focusing on protein–ligand binding and interaction assessment.
 
@@ -196,7 +187,7 @@ Molecular docking analysis exploring ligand interactions with Cyclooxygenase-2 (
 
 ---
 
-### 6. AChE–Donepezil Molecular Interaction Analysis
+### 5. AChE–Donepezil Molecular Interaction Analysis
 
 Structural analysis of Acetylcholinesterase (AChE) and Donepezil interactions using the crystal structure PDB 1EVE to investigate protein–ligand binding.
 
@@ -206,7 +197,7 @@ Structural analysis of Acetylcholinesterase (AChE) and Donepezil interactions us
 
 ---
 
-### 7. IL34 Protein Structure Prediction and Refinement
+### 6. IL34 Protein Structure Prediction and Refinement
 
 Computational protein structure analysis of IL34 (UniProt: Q8WWI3), involving AlphaFold structure prediction and GalaxyRefine-based structural refinement.
 
@@ -216,13 +207,14 @@ Computational protein structure analysis of IL34 (UniProt: Q8WWI3), involving Al
 
 ---
 
-### 8. Automated Molecular Docking Pipeline
+### 7. Automated Molecular Docking Pipeline
 
 An automated computational workflow integrating protein and ligand preparation, molecular docking, molecular property assessment, and molecular dynamics simulation.
 
 **Technologies:** Python | Open Babel | AutoDock Vina | RDKit | OpenMM
 
 [View Repository](YOUR_DOCKING_PIPELINE_REPOSITORY_LINK)
+
 
 
 <!-- ================================================= -->
